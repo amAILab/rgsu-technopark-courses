@@ -1,0 +1,1293 @@
+{
+  "center_xy": [
+    -8.548083305358887,
+    -30.295888900756836
+  ],
+  "source_counts": {
+    "outer": 98,
+    "inner": 99
+  },
+  "pair_count": 98,
+  "quarter_counts": [
+    25,
+    25,
+    24,
+    24
+  ],
+  "pairs": [
+    {
+      "quarter": 1,
+      "pair": 1,
+      "files": [
+        "quarter_01/1_1.stl",
+        "quarter_01/1_2.stl"
+      ],
+      "angle_delta": 123.75958076885911,
+      "outer_angle": 236.3295185544102,
+      "inner_angle": 0.08909932326935177,
+      "outer_triangles": 3094,
+      "inner_triangles": 1598
+    },
+    {
+      "quarter": 1,
+      "pair": 2,
+      "files": [
+        "quarter_01/2_1.stl",
+        "quarter_01/2_2.stl"
+      ],
+      "angle_delta": 15.542267238138493,
+      "outer_angle": 344.550683789552,
+      "inner_angle": 0.09295102769050345,
+      "outer_triangles": 3106,
+      "inner_triangles": 1704
+    },
+    {
+      "quarter": 1,
+      "pair": 3,
+      "files": [
+        "quarter_01/3_1.stl",
+        "quarter_01/3_2.stl"
+      ],
+      "angle_delta": 14.838860349692368,
+      "outer_angle": 345.27941015161,
+      "inner_angle": 0.11827050130244743,
+      "outer_triangles": 3202,
+      "inner_triangles": 1698
+    },
+    {
+      "quarter": 1,
+      "pair": 4,
+      "files": [
+        "quarter_01/4_1.stl",
+        "quarter_01/4_2.stl"
+      ],
+      "angle_delta": 6.986515705886177,
+      "outer_angle": 353.1504810175038,
+      "inner_angle": 0.13699672338998425,
+      "outer_triangles": 3090,
+      "inner_triangles": 1692
+    },
+    {
+      "quarter": 1,
+      "pair": 5,
+      "files": [
+        "quarter_01/5_1.stl",
+        "quarter_01/5_2.stl"
+      ],
+      "angle_delta": 6.8772628313308815,
+      "outer_angle": 353.29401950530934,
+      "inner_angle": 0.17128233664021764,
+      "outer_triangles": 3092,
+      "inner_triangles": 1716
+    },
+    {
+      "quarter": 1,
+      "pair": 6,
+      "files": [
+        "quarter_01/6_1.stl",
+        "quarter_01/6_2.stl"
+      ],
+      "angle_delta": 4.430152152568553,
+      "outer_angle": 355.75392648386196,
+      "inner_angle": 0.18407863643057,
+      "outer_triangles": 3016,
+      "inner_triangles": 1776
+    },
+    {
+      "quarter": 1,
+      "pair": 7,
+      "files": [
+        "quarter_01/7_1.stl",
+        "quarter_01/7_2.stl"
+      ],
+      "angle_delta": 4.038718151357898,
+      "outer_angle": 356.17662744062295,
+      "inner_angle": 0.2153455919807925,
+      "outer_triangles": 3160,
+      "inner_triangles": 1680
+    },
+    {
+      "quarter": 1,
+      "pair": 8,
+      "files": [
+        "quarter_01/8_1.stl",
+        "quarter_01/8_2.stl"
+      ],
+      "angle_delta": 2.894665400664735,
+      "outer_angle": 357.3218814888083,
+      "inner_angle": 0.21654688947296563,
+      "outer_triangles": 3144,
+      "inner_triangles": 1838
+    },
+    {
+      "quarter": 1,
+      "pair": 9,
+      "files": [
+        "quarter_01/9_1.stl",
+        "quarter_01/9_2.stl"
+      ],
+      "angle_delta": 2.7201771187454824,
+      "outer_angle": 357.5084944138056,
+      "inner_angle": 0.22867153255106132,
+      "outer_triangles": 3250,
+      "inner_triangles": 1742
+    },
+    {
+      "quarter": 1,
+      "pair": 10,
+      "files": [
+        "quarter_01/10_1.stl",
+        "quarter_01/10_2.stl"
+      ],
+      "angle_delta": 2.2784394970045696,
+      "outer_angle": 357.9752865774158,
+      "inner_angle": 0.25372607442034223,
+      "outer_triangles": 3076,
+      "inner_triangles": 1718
+    },
+    {
+      "quarter": 1,
+      "pair": 11,
+      "files": [
+        "quarter_01/11_1.stl",
+        "quarter_01/11_2.stl"
+      ],
+      "angle_delta": 2.0531390074468163,
+      "outer_angle": 358.2040208071578,
+      "inner_angle": 0.25715981460467674,
+      "outer_triangles": 3298,
+      "inner_triangles": 1642
+    },
+    {
+      "quarter": 1,
+      "pair": 12,
+      "files": [
+        "quarter_01/12_1.stl",
+        "quarter_01/12_2.stl"
+      ],
+      "angle_delta": 1.7641612952417063,
+      "outer_angle": 358.51639943580903,
+      "inner_angle": 0.2805607310507412,
+      "outer_triangles": 3182,
+      "inner_triangles": 1558
+    },
+    {
+      "quarter": 1,
+      "pair": 13,
+      "files": [
+        "quarter_01/13_1.stl",
+        "quarter_01/13_2.stl"
+      ],
+      "angle_delta": 1.7760752260487607,
+      "outer_angle": 358.5735882850217,
+      "inner_angle": 0.349663511070446,
+      "outer_triangles": 2834,
+      "inner_triangles": 1704
+    },
+    {
+      "quarter": 1,
+      "pair": 14,
+      "files": [
+        "quarter_01/14_1.stl",
+        "quarter_01/14_2.stl"
+      ],
+      "angle_delta": 1.7524610187290364,
+      "outer_angle": 358.60253323178335,
+      "inner_angle": 0.354994250512334,
+      "outer_triangles": 2848,
+      "inner_triangles": 1608
+    },
+    {
+      "quarter": 1,
+      "pair": 15,
+      "files": [
+        "quarter_01/15_1.stl",
+        "quarter_01/15_2.stl"
+      ],
+      "angle_delta": 1.7687463674677701,
+      "outer_angle": 358.61029964199776,
+      "inner_angle": 0.3790460094655259,
+      "outer_triangles": 2846,
+      "inner_triangles": 1700
+    },
+    {
+      "quarter": 1,
+      "pair": 16,
+      "files": [
+        "quarter_01/16_1.stl",
+        "quarter_01/16_2.stl"
+      ],
+      "angle_delta": 1.764048474399715,
+      "outer_angle": 358.6175040123748,
+      "inner_angle": 0.3815524867745239,
+      "outer_triangles": 3284,
+      "inner_triangles": 1576
+    },
+    {
+      "quarter": 1,
+      "pair": 17,
+      "files": [
+        "quarter_01/17_1.stl",
+        "quarter_01/17_2.stl"
+      ],
+      "angle_delta": 1.75764817292702,
+      "outer_angle": 358.6336750952743,
+      "inner_angle": 0.39132326820140406,
+      "outer_triangles": 2804,
+      "inner_triangles": 1506
+    },
+    {
+      "quarter": 1,
+      "pair": 18,
+      "files": [
+        "quarter_01/18_1.stl",
+        "quarter_01/18_2.stl"
+      ],
+      "angle_delta": 1.7693853453379234,
+      "outer_angle": 358.6393847674329,
+      "inner_angle": 0.4087701127708101,
+      "outer_triangles": 2904,
+      "inner_triangles": 1658
+    },
+    {
+      "quarter": 1,
+      "pair": 19,
+      "files": [
+        "quarter_01/19_1.stl",
+        "quarter_01/19_2.stl"
+      ],
+      "angle_delta": 1.8275803901885865,
+      "outer_angle": 358.64005170618464,
+      "inner_angle": 0.4676320963731655,
+      "outer_triangles": 2916,
+      "inner_triangles": 1560
+    },
+    {
+      "quarter": 1,
+      "pair": 20,
+      "files": [
+        "quarter_01/20_1.stl",
+        "quarter_01/20_2.stl"
+      ],
+      "angle_delta": 1.7789218286309278,
+      "outer_angle": 358.69086451647723,
+      "inner_angle": 0.4697863451082185,
+      "outer_triangles": 2962,
+      "inner_triangles": 1704
+    },
+    {
+      "quarter": 1,
+      "pair": 21,
+      "files": [
+        "quarter_01/21_1.stl",
+        "quarter_01/21_2.stl"
+      ],
+      "angle_delta": 1.8114833615316002,
+      "outer_angle": 358.6970779210748,
+      "inner_angle": 0.5085612826064789,
+      "outer_triangles": 2998,
+      "inner_triangles": 1698
+    },
+    {
+      "quarter": 1,
+      "pair": 22,
+      "files": [
+        "quarter_01/22_1.stl",
+        "quarter_01/22_2.stl"
+      ],
+      "angle_delta": 1.8257426169268456,
+      "outer_angle": 358.7095952802965,
+      "inner_angle": 0.5353378972234282,
+      "outer_triangles": 2922,
+      "inner_triangles": 1658
+    },
+    {
+      "quarter": 1,
+      "pair": 23,
+      "files": [
+        "quarter_01/23_1.stl",
+        "quarter_01/23_2.stl"
+      ],
+      "angle_delta": 1.816713918624373,
+      "outer_angle": 358.7276980212303,
+      "inner_angle": 0.54441193985474,
+      "outer_triangles": 2872,
+      "inner_triangles": 1566
+    },
+    {
+      "quarter": 1,
+      "pair": 24,
+      "files": [
+        "quarter_01/24_1.stl",
+        "quarter_01/24_2.stl"
+      ],
+      "angle_delta": 1.894455443693687,
+      "outer_angle": 358.7399317267441,
+      "inner_angle": 0.6343871704377761,
+      "outer_triangles": 3100,
+      "inner_triangles": 1666
+    },
+    {
+      "quarter": 1,
+      "pair": 25,
+      "files": [
+        "quarter_01/25_1.stl",
+        "quarter_01/25_2.stl"
+      ],
+      "angle_delta": 1.892624763072149,
+      "outer_angle": 358.7462490871684,
+      "inner_angle": 0.6388738502405431,
+      "outer_triangles": 2842,
+      "inner_triangles": 1616
+    },
+    {
+      "quarter": 2,
+      "pair": 1,
+      "files": [
+        "quarter_02/1_1.stl",
+        "quarter_02/1_2.stl"
+      ],
+      "angle_delta": 1.9047767805750482,
+      "outer_angle": 358.7671012987533,
+      "inner_angle": 0.6718780793283372,
+      "outer_triangles": 2798,
+      "inner_triangles": 1574
+    },
+    {
+      "quarter": 2,
+      "pair": 2,
+      "files": [
+        "quarter_02/2_1.stl",
+        "quarter_02/2_2.stl"
+      ],
+      "angle_delta": 1.918513635726299,
+      "outer_angle": 358.7984137083367,
+      "inner_angle": 0.7169273440629809,
+      "outer_triangles": 3008,
+      "inner_triangles": 1628
+    },
+    {
+      "quarter": 2,
+      "pair": 3,
+      "files": [
+        "quarter_02/3_1.stl",
+        "quarter_02/3_2.stl"
+      ],
+      "angle_delta": 1.9058285429084663,
+      "outer_angle": 358.82357221578496,
+      "inner_angle": 0.7294007586934868,
+      "outer_triangles": 2968,
+      "inner_triangles": 1704
+    },
+    {
+      "quarter": 2,
+      "pair": 4,
+      "files": [
+        "quarter_02/4_1.stl",
+        "quarter_02/4_2.stl"
+      ],
+      "angle_delta": 1.905540154643063,
+      "outer_angle": 358.85403360632705,
+      "inner_angle": 0.7595737609701132,
+      "outer_triangles": 2862,
+      "inner_triangles": 1584
+    },
+    {
+      "quarter": 2,
+      "pair": 5,
+      "files": [
+        "quarter_02/5_1.stl",
+        "quarter_02/5_2.stl"
+      ],
+      "angle_delta": 1.9193960639174747,
+      "outer_angle": 358.87266571426727,
+      "inner_angle": 0.7920617781846886,
+      "outer_triangles": 3304,
+      "inner_triangles": 1648
+    },
+    {
+      "quarter": 2,
+      "pair": 6,
+      "files": [
+        "quarter_02/6_1.stl",
+        "quarter_02/6_2.stl"
+      ],
+      "angle_delta": 1.8840057325376165,
+      "outer_angle": 358.9198078266518,
+      "inner_angle": 0.8038135591894502,
+      "outer_triangles": 2898,
+      "inner_triangles": 1496
+    },
+    {
+      "quarter": 2,
+      "pair": 7,
+      "files": [
+        "quarter_02/7_1.stl",
+        "quarter_02/7_2.stl"
+      ],
+      "angle_delta": 1.93590115757263,
+      "outer_angle": 358.9291456674756,
+      "inner_angle": 0.865046825048239,
+      "outer_triangles": 3070,
+      "inner_triangles": 1714
+    },
+    {
+      "quarter": 2,
+      "pair": 8,
+      "files": [
+        "quarter_02/8_1.stl",
+        "quarter_02/8_2.stl"
+      ],
+      "angle_delta": 1.949204928722338,
+      "outer_angle": 358.9599862340735,
+      "inner_angle": 0.9091911627957643,
+      "outer_triangles": 3056,
+      "inner_triangles": 1640
+    },
+    {
+      "quarter": 2,
+      "pair": 9,
+      "files": [
+        "quarter_02/9_1.stl",
+        "quarter_02/9_2.stl"
+      ],
+      "angle_delta": 1.950208681799495,
+      "outer_angle": 358.96598132083653,
+      "inner_angle": 0.9161900026360286,
+      "outer_triangles": 3198,
+      "inner_triangles": 1512
+    },
+    {
+      "quarter": 2,
+      "pair": 10,
+      "files": [
+        "quarter_02/10_1.stl",
+        "quarter_02/10_2.stl"
+      ],
+      "angle_delta": 2.044247136858189,
+      "outer_angle": 359.0092080095973,
+      "inner_angle": 1.0534551464554625,
+      "outer_triangles": 3098,
+      "inner_triangles": 1674
+    },
+    {
+      "quarter": 2,
+      "pair": 11,
+      "files": [
+        "quarter_02/11_1.stl",
+        "quarter_02/11_2.stl"
+      ],
+      "angle_delta": 2.089172806466877,
+      "outer_angle": 359.02770228858674,
+      "inner_angle": 1.116875095053615,
+      "outer_triangles": 3006,
+      "inner_triangles": 1528
+    },
+    {
+      "quarter": 2,
+      "pair": 12,
+      "files": [
+        "quarter_02/12_1.stl",
+        "quarter_02/12_2.stl"
+      ],
+      "angle_delta": 2.112441207937991,
+      "outer_angle": 359.05898826457684,
+      "inner_angle": 1.1714294725148875,
+      "outer_triangles": 3152,
+      "inner_triangles": 1676
+    },
+    {
+      "quarter": 2,
+      "pair": 13,
+      "files": [
+        "quarter_02/13_1.stl",
+        "quarter_02/13_2.stl"
+      ],
+      "angle_delta": 0.7737526247425706,
+      "outer_angle": 180.51839105382388,
+      "inner_angle": 179.7446384290813,
+      "outer_triangles": 3260,
+      "inner_triangles": 1710
+    },
+    {
+      "quarter": 2,
+      "pair": 14,
+      "files": [
+        "quarter_02/14_1.stl",
+        "quarter_02/14_2.stl"
+      ],
+      "angle_delta": 0.8388439680286126,
+      "outer_angle": 180.5624740742562,
+      "inner_angle": 179.72363010622757,
+      "outer_triangles": 3210,
+      "inner_triangles": 1812
+    },
+    {
+      "quarter": 2,
+      "pair": 15,
+      "files": [
+        "quarter_02/15_1.stl",
+        "quarter_02/15_2.stl"
+      ],
+      "angle_delta": 0.697514645594083,
+      "outer_angle": 180.49206261611607,
+      "inner_angle": 179.794547970522,
+      "outer_triangles": 3226,
+      "inner_triangles": 1662
+    },
+    {
+      "quarter": 2,
+      "pair": 16,
+      "files": [
+        "quarter_02/16_1.stl",
+        "quarter_02/16_2.stl"
+      ],
+      "angle_delta": 0.8351000507966546,
+      "outer_angle": 180.56205992786158,
+      "inner_angle": 179.72695987706493,
+      "outer_triangles": 3134,
+      "inner_triangles": 1668
+    },
+    {
+      "quarter": 2,
+      "pair": 17,
+      "files": [
+        "quarter_02/17_1.stl",
+        "quarter_02/17_2.stl"
+      ],
+      "angle_delta": 0.9417668858388026,
+      "outer_angle": 180.61832057402037,
+      "inner_angle": 179.67655368818157,
+      "outer_triangles": 3212,
+      "inner_triangles": 1652
+    },
+    {
+      "quarter": 2,
+      "pair": 18,
+      "files": [
+        "quarter_02/18_1.stl",
+        "quarter_02/18_2.stl"
+      ],
+      "angle_delta": 0.9008755150117338,
+      "outer_angle": 180.5984901720561,
+      "inner_angle": 179.69761465704437,
+      "outer_triangles": 3116,
+      "inner_triangles": 1768
+    },
+    {
+      "quarter": 2,
+      "pair": 19,
+      "files": [
+        "quarter_02/19_1.stl",
+        "quarter_02/19_2.stl"
+      ],
+      "angle_delta": 0.6121290725511699,
+      "outer_angle": 180.47050528341197,
+      "inner_angle": 179.8583762108608,
+      "outer_triangles": 3302,
+      "inner_triangles": 1636
+    },
+    {
+      "quarter": 2,
+      "pair": 20,
+      "files": [
+        "quarter_02/20_1.stl",
+        "quarter_02/20_2.stl"
+      ],
+      "angle_delta": 2.205010023503519,
+      "outer_angle": 359.06761552725646,
+      "inner_angle": 1.27262555076004,
+      "outer_triangles": 3022,
+      "inner_triangles": 1608
+    },
+    {
+      "quarter": 2,
+      "pair": 21,
+      "files": [
+        "quarter_02/21_1.stl",
+        "quarter_02/21_2.stl"
+      ],
+      "angle_delta": 1.0178684999403345,
+      "outer_angle": 180.68758462406646,
+      "inner_angle": 179.66971612412613,
+      "outer_triangles": 3050,
+      "inner_triangles": 1836
+    },
+    {
+      "quarter": 2,
+      "pair": 22,
+      "files": [
+        "quarter_02/22_1.stl",
+        "quarter_02/22_2.stl"
+      ],
+      "angle_delta": 1.0563222525697142,
+      "outer_angle": 180.72591900852052,
+      "inner_angle": 179.6695967559508,
+      "outer_triangles": 3126,
+      "inner_triangles": 1654
+    },
+    {
+      "quarter": 2,
+      "pair": 23,
+      "files": [
+        "quarter_02/23_1.stl",
+        "quarter_02/23_2.stl"
+      ],
+      "angle_delta": 1.0588324684509587,
+      "outer_angle": 180.7284159988495,
+      "inner_angle": 179.66958353039854,
+      "outer_triangles": 3106,
+      "inner_triangles": 1532
+    },
+    {
+      "quarter": 2,
+      "pair": 24,
+      "files": [
+        "quarter_02/24_1.stl",
+        "quarter_02/24_2.stl"
+      ],
+      "angle_delta": 0.4457529481935296,
+      "outer_angle": 180.44575294819353,
+      "inner_angle": 180.0,
+      "outer_triangles": 3336,
+      "inner_triangles": 1574
+    },
+    {
+      "quarter": 2,
+      "pair": 25,
+      "files": [
+        "quarter_02/25_1.stl",
+        "quarter_02/25_2.stl"
+      ],
+      "angle_delta": 2.3135910853753785,
+      "outer_angle": 359.0730891581013,
+      "inner_angle": 1.3866802434766896,
+      "outer_triangles": 2992,
+      "inner_triangles": 1706
+    },
+    {
+      "quarter": 3,
+      "pair": 1,
+      "files": [
+        "quarter_03/1_1.stl",
+        "quarter_03/1_2.stl"
+      ],
+      "angle_delta": 1.1234284207618828,
+      "outer_angle": 180.79197880100284,
+      "inner_angle": 179.66855038024096,
+      "outer_triangles": 3156,
+      "inner_triangles": 1768
+    },
+    {
+      "quarter": 3,
+      "pair": 2,
+      "files": [
+        "quarter_03/2_1.stl",
+        "quarter_03/2_2.stl"
+      ],
+      "angle_delta": 1.2089390128344348,
+      "outer_angle": 180.85646751120044,
+      "inner_angle": 179.647528498366,
+      "outer_triangles": 3010,
+      "inner_triangles": 1552
+    },
+    {
+      "quarter": 3,
+      "pair": 3,
+      "files": [
+        "quarter_03/3_1.stl",
+        "quarter_03/3_2.stl"
+      ],
+      "angle_delta": 1.2598638705138967,
+      "outer_angle": 180.89635723580935,
+      "inner_angle": 179.63649336529545,
+      "outer_triangles": 3150,
+      "inner_triangles": 1802
+    },
+    {
+      "quarter": 3,
+      "pair": 4,
+      "files": [
+        "quarter_03/4_1.stl",
+        "quarter_03/4_2.stl"
+      ],
+      "angle_delta": 2.3871130991656173,
+      "outer_angle": 359.07850994688215,
+      "inner_angle": 1.4656230460478241,
+      "outer_triangles": 3350,
+      "inner_triangles": 1580
+    },
+    {
+      "quarter": 3,
+      "pair": 5,
+      "files": [
+        "quarter_03/5_1.stl",
+        "quarter_03/5_2.stl"
+      ],
+      "angle_delta": 2.4031011471038255,
+      "outer_angle": 359.1004564258731,
+      "inner_angle": 1.5035575729769448,
+      "outer_triangles": 3152,
+      "inner_triangles": 1694
+    },
+    {
+      "quarter": 3,
+      "pair": 6,
+      "files": [
+        "quarter_03/6_1.stl",
+        "quarter_03/6_2.stl"
+      ],
+      "angle_delta": 1.3931863553346204,
+      "outer_angle": 181.02568307419145,
+      "inner_angle": 179.63249671885683,
+      "outer_triangles": 3100,
+      "inner_triangles": 1632
+    },
+    {
+      "quarter": 3,
+      "pair": 7,
+      "files": [
+        "quarter_03/7_1.stl",
+        "quarter_03/7_2.stl"
+      ],
+      "angle_delta": 1.4235827132904149,
+      "outer_angle": 181.04681284924638,
+      "inner_angle": 179.62323013595596,
+      "outer_triangles": 2866,
+      "inner_triangles": 1760
+    },
+    {
+      "quarter": 3,
+      "pair": 8,
+      "files": [
+        "quarter_03/8_1.stl",
+        "quarter_03/8_2.stl"
+      ],
+      "angle_delta": 1.5727137142004892,
+      "outer_angle": 181.17889265968356,
+      "inner_angle": 179.60617894548307,
+      "outer_triangles": 2852,
+      "inner_triangles": 1676
+    },
+    {
+      "quarter": 3,
+      "pair": 9,
+      "files": [
+        "quarter_03/9_1.stl",
+        "quarter_03/9_2.stl"
+      ],
+      "angle_delta": 1.617440030801447,
+      "outer_angle": 181.20494376565495,
+      "inner_angle": 179.5875037348535,
+      "outer_triangles": 3024,
+      "inner_triangles": 1570
+    },
+    {
+      "quarter": 3,
+      "pair": 10,
+      "files": [
+        "quarter_03/10_1.stl",
+        "quarter_03/10_2.stl"
+      ],
+      "angle_delta": 2.6534150005634274,
+      "outer_angle": 359.10629206339166,
+      "inner_angle": 1.7597070639551475,
+      "outer_triangles": 3194,
+      "inner_triangles": 1630
+    },
+    {
+      "quarter": 3,
+      "pair": 11,
+      "files": [
+        "quarter_03/11_1.stl",
+        "quarter_03/11_2.stl"
+      ],
+      "angle_delta": 1.7381547036968925,
+      "outer_angle": 181.32278704032834,
+      "inner_angle": 179.58463233663144,
+      "outer_triangles": 2842,
+      "inner_triangles": 1730
+    },
+    {
+      "quarter": 3,
+      "pair": 12,
+      "files": [
+        "quarter_03/12_1.stl",
+        "quarter_03/12_2.stl"
+      ],
+      "angle_delta": 1.7987303484301265,
+      "outer_angle": 181.38304705895757,
+      "inner_angle": 179.58431671052745,
+      "outer_triangles": 2978,
+      "inner_triangles": 1660
+    },
+    {
+      "quarter": 3,
+      "pair": 13,
+      "files": [
+        "quarter_03/13_1.stl",
+        "quarter_03/13_2.stl"
+      ],
+      "angle_delta": 2.7315829421478384,
+      "outer_angle": 359.1339986639881,
+      "inner_angle": 1.8655816061359474,
+      "outer_triangles": 3094,
+      "inner_triangles": 1670
+    },
+    {
+      "quarter": 3,
+      "pair": 14,
+      "files": [
+        "quarter_03/14_1.stl",
+        "quarter_03/14_2.stl"
+      ],
+      "angle_delta": 1.95021450682259,
+      "outer_angle": 181.53271840189848,
+      "inner_angle": 179.5825038950759,
+      "outer_triangles": 2992,
+      "inner_triangles": 1776
+    },
+    {
+      "quarter": 3,
+      "pair": 15,
+      "files": [
+        "quarter_03/15_1.stl",
+        "quarter_03/15_2.stl"
+      ],
+      "angle_delta": 1.9748894465146236,
+      "outer_angle": 181.55063705358378,
+      "inner_angle": 179.57574760706916,
+      "outer_triangles": 2752,
+      "inner_triangles": 1708
+    },
+    {
+      "quarter": 3,
+      "pair": 16,
+      "files": [
+        "quarter_03/16_1.stl",
+        "quarter_03/16_2.stl"
+      ],
+      "angle_delta": 2.929527743456447,
+      "outer_angle": 359.1398643233725,
+      "inner_angle": 2.069392066828982,
+      "outer_triangles": 3114,
+      "inner_triangles": 1614
+    },
+    {
+      "quarter": 3,
+      "pair": 17,
+      "files": [
+        "quarter_03/17_1.stl",
+        "quarter_03/17_2.stl"
+      ],
+      "angle_delta": 2.157424246610617,
+      "outer_angle": 181.70830794592632,
+      "inner_angle": 179.5508836993157,
+      "outer_triangles": 2782,
+      "inner_triangles": 1590
+    },
+    {
+      "quarter": 3,
+      "pair": 18,
+      "files": [
+        "quarter_03/18_1.stl",
+        "quarter_03/18_2.stl"
+      ],
+      "angle_delta": 2.260426183353758,
+      "outer_angle": 181.80706724285076,
+      "inner_angle": 179.546641059497,
+      "outer_triangles": 2924,
+      "inner_triangles": 1608
+    },
+    {
+      "quarter": 3,
+      "pair": 19,
+      "files": [
+        "quarter_03/19_1.stl",
+        "quarter_03/19_2.stl"
+      ],
+      "angle_delta": 2.320778327217738,
+      "outer_angle": 181.85570814675685,
+      "inner_angle": 179.53492981953912,
+      "outer_triangles": 2838,
+      "inner_triangles": 1616
+    },
+    {
+      "quarter": 3,
+      "pair": 20,
+      "files": [
+        "quarter_03/20_1.stl",
+        "quarter_03/20_2.stl"
+      ],
+      "angle_delta": 3.2220542260138245,
+      "outer_angle": 359.14738143931464,
+      "inner_angle": 2.369435665328467,
+      "outer_triangles": 3314,
+      "inner_triangles": 1648
+    },
+    {
+      "quarter": 3,
+      "pair": 21,
+      "files": [
+        "quarter_03/21_1.stl",
+        "quarter_03/21_2.stl"
+      ],
+      "angle_delta": 2.509806489640539,
+      "outer_angle": 182.04192104427347,
+      "inner_angle": 179.53211455463293,
+      "outer_triangles": 2892,
+      "inner_triangles": 1576
+    },
+    {
+      "quarter": 3,
+      "pair": 22,
+      "files": [
+        "quarter_03/22_1.stl",
+        "quarter_03/22_2.stl"
+      ],
+      "angle_delta": 2.6697590047725157,
+      "outer_angle": 182.19247080147676,
+      "inner_angle": 179.52271179670424,
+      "outer_triangles": 2718,
+      "inner_triangles": 1564
+    },
+    {
+      "quarter": 3,
+      "pair": 23,
+      "files": [
+        "quarter_03/23_1.stl",
+        "quarter_03/23_2.stl"
+      ],
+      "angle_delta": 2.7024208013528153,
+      "outer_angle": 182.22005885045147,
+      "inner_angle": 179.51763804909865,
+      "outer_triangles": 2948,
+      "inner_triangles": 1598
+    },
+    {
+      "quarter": 3,
+      "pair": 24,
+      "files": [
+        "quarter_03/24_1.stl",
+        "quarter_03/24_2.stl"
+      ],
+      "angle_delta": 2.8738497993205954,
+      "outer_angle": 182.38957445723187,
+      "inner_angle": 179.51572465791128,
+      "outer_triangles": 2786,
+      "inner_triangles": 1644
+    },
+    {
+      "quarter": 4,
+      "pair": 1,
+      "files": [
+        "quarter_04/1_1.stl",
+        "quarter_04/1_2.stl"
+      ],
+      "angle_delta": 2.9783540843667424,
+      "outer_angle": 182.48938313295275,
+      "inner_angle": 179.511029048586,
+      "outer_triangles": 2938,
+      "inner_triangles": 1580
+    },
+    {
+      "quarter": 4,
+      "pair": 2,
+      "files": [
+        "quarter_04/2_1.stl",
+        "quarter_04/2_2.stl"
+      ],
+      "angle_delta": 3.6635213580050277,
+      "outer_angle": 359.1712215215645,
+      "inner_angle": 2.8347428795695464,
+      "outer_triangles": 3188,
+      "inner_triangles": 1632
+    },
+    {
+      "quarter": 4,
+      "pair": 3,
+      "files": [
+        "quarter_04/3_1.stl",
+        "quarter_04/3_2.stl"
+      ],
+      "angle_delta": 3.2366826913160196,
+      "outer_angle": 182.74754652026982,
+      "inner_angle": 179.5108638289538,
+      "outer_triangles": 2750,
+      "inner_triangles": 1752
+    },
+    {
+      "quarter": 4,
+      "pair": 4,
+      "files": [
+        "quarter_04/4_1.stl",
+        "quarter_04/4_2.stl"
+      ],
+      "angle_delta": 3.3170897072580487,
+      "outer_angle": 182.82201125712385,
+      "inner_angle": 179.5049215498658,
+      "outer_triangles": 2894,
+      "inner_triangles": 1788
+    },
+    {
+      "quarter": 4,
+      "pair": 5,
+      "files": [
+        "quarter_04/5_1.stl",
+        "quarter_04/5_2.stl"
+      ],
+      "angle_delta": 4.109622366124768,
+      "outer_angle": 359.19230804540877,
+      "inner_angle": 3.301930411533533,
+      "outer_triangles": 3304,
+      "inner_triangles": 1670
+    },
+    {
+      "quarter": 4,
+      "pair": 6,
+      "files": [
+        "quarter_04/6_1.stl",
+        "quarter_04/6_2.stl"
+      ],
+      "angle_delta": 3.511390409707417,
+      "outer_angle": 183.00847483927072,
+      "inner_angle": 179.4970844295633,
+      "outer_triangles": 2772,
+      "inner_triangles": 1654
+    },
+    {
+      "quarter": 4,
+      "pair": 7,
+      "files": [
+        "quarter_04/7_1.stl",
+        "quarter_04/7_2.stl"
+      ],
+      "angle_delta": 3.683406313339475,
+      "outer_angle": 183.17565522182443,
+      "inner_angle": 179.49224890848495,
+      "outer_triangles": 2898,
+      "inner_triangles": 1746
+    },
+    {
+      "quarter": 4,
+      "pair": 8,
+      "files": [
+        "quarter_04/8_1.stl",
+        "quarter_04/8_2.stl"
+      ],
+      "angle_delta": 4.049310041535335,
+      "outer_angle": 183.53408443660223,
+      "inner_angle": 179.4847743950669,
+      "outer_triangles": 2694,
+      "inner_triangles": 1588
+    },
+    {
+      "quarter": 4,
+      "pair": 9,
+      "files": [
+        "quarter_04/9_1.stl",
+        "quarter_04/9_2.stl"
+      ],
+      "angle_delta": 4.106696363329121,
+      "outer_angle": 183.59140980625844,
+      "inner_angle": 179.48471344292932,
+      "outer_triangles": 2914,
+      "inner_triangles": 1658
+    },
+    {
+      "quarter": 4,
+      "pair": 10,
+      "files": [
+        "quarter_04/10_1.stl",
+        "quarter_04/10_2.stl"
+      ],
+      "angle_delta": 4.375494536724489,
+      "outer_angle": 183.8594016794206,
+      "inner_angle": 179.48390714269613,
+      "outer_triangles": 2782,
+      "inner_triangles": 1724
+    },
+    {
+      "quarter": 4,
+      "pair": 11,
+      "files": [
+        "quarter_04/11_1.stl",
+        "quarter_04/11_2.stl"
+      ],
+      "angle_delta": 4.651078943651072,
+      "outer_angle": 184.0857160115206,
+      "inner_angle": 179.43463706786952,
+      "outer_triangles": 2946,
+      "inner_triangles": 1764
+    },
+    {
+      "quarter": 4,
+      "pair": 12,
+      "files": [
+        "quarter_04/12_1.stl",
+        "quarter_04/12_2.stl"
+      ],
+      "angle_delta": 4.857462016723872,
+      "outer_angle": 184.27159381577863,
+      "inner_angle": 179.41413179905476,
+      "outer_triangles": 2856,
+      "inner_triangles": 1770
+    },
+    {
+      "quarter": 4,
+      "pair": 13,
+      "files": [
+        "quarter_04/13_1.stl",
+        "quarter_04/13_2.stl"
+      ],
+      "angle_delta": 5.47859861126409,
+      "outer_angle": 184.8392508370809,
+      "inner_angle": 179.3606522258168,
+      "outer_triangles": 2946,
+      "inner_triangles": 2
+    },
+    {
+      "quarter": 4,
+      "pair": 14,
+      "files": [
+        "quarter_04/14_1.stl",
+        "quarter_04/14_2.stl"
+      ],
+      "angle_delta": 5.773114646701401,
+      "outer_angle": 185.0285599463822,
+      "inner_angle": 179.2554452996808,
+      "outer_triangles": 2874,
+      "inner_triangles": 1696
+    },
+    {
+      "quarter": 4,
+      "pair": 15,
+      "files": [
+        "quarter_04/15_1.stl",
+        "quarter_04/15_2.stl"
+      ],
+      "angle_delta": 6.738041796227719,
+      "outer_angle": 185.95238149399933,
+      "inner_angle": 179.2143396977716,
+      "outer_triangles": 2968,
+      "inner_triangles": 1718
+    },
+    {
+      "quarter": 4,
+      "pair": 16,
+      "files": [
+        "quarter_04/16_1.stl",
+        "quarter_04/16_2.stl"
+      ],
+      "angle_delta": 7.292739182343695,
+      "outer_angle": 186.2455028201928,
+      "inner_angle": 178.9527636378491,
+      "outer_triangles": 2892,
+      "inner_triangles": 1672
+    },
+    {
+      "quarter": 4,
+      "pair": 17,
+      "files": [
+        "quarter_04/17_1.stl",
+        "quarter_04/17_2.stl"
+      ],
+      "angle_delta": 7.031212962558811,
+      "outer_angle": 359.21446904054056,
+      "inner_angle": 6.245682003099375,
+      "outer_triangles": 3324,
+      "inner_triangles": 1694
+    },
+    {
+      "quarter": 4,
+      "pair": 18,
+      "files": [
+        "quarter_04/18_1.stl",
+        "quarter_04/18_2.stl"
+      ],
+      "angle_delta": 7.120879336592907,
+      "outer_angle": 359.24485852979365,
+      "inner_angle": 6.365737866386553,
+      "outer_triangles": 3306,
+      "inner_triangles": 1690
+    },
+    {
+      "quarter": 4,
+      "pair": 19,
+      "files": [
+        "quarter_04/19_1.stl",
+        "quarter_04/19_2.stl"
+      ],
+      "angle_delta": 10.555955735920776,
+      "outer_angle": 188.6374971658827,
+      "inner_angle": 178.08154142996193,
+      "outer_triangles": 2850,
+      "inner_triangles": 1628
+    },
+    {
+      "quarter": 4,
+      "pair": 20,
+      "files": [
+        "quarter_04/20_1.stl",
+        "quarter_04/20_2.stl"
+      ],
+      "angle_delta": 9.610275561098973,
+      "outer_angle": 188.31784078129564,
+      "inner_angle": 178.70756522019667,
+      "outer_triangles": 2936,
+      "inner_triangles": 1710
+    },
+    {
+      "quarter": 4,
+      "pair": 21,
+      "files": [
+        "quarter_04/21_1.stl",
+        "quarter_04/21_2.stl"
+      ],
+      "angle_delta": 19.830796596632922,
+      "outer_angle": 194.5574505044641,
+      "inner_angle": 174.72665390783118,
+      "outer_triangles": 2876,
+      "inner_triangles": 1684
+    },
+    {
+      "quarter": 4,
+      "pair": 22,
+      "files": [
+        "quarter_04/22_1.stl",
+        "quarter_04/22_2.stl"
+      ],
+      "angle_delta": 16.583447294082106,
+      "outer_angle": 194.46310906960454,
+      "inner_angle": 177.87966177552244,
+      "outer_triangles": 2900,
+      "inner_triangles": 1604
+    },
+    {
+      "quarter": 4,
+      "pair": 23,
+      "files": [
+        "quarter_04/23_1.stl",
+        "quarter_04/23_2.stl"
+      ],
+      "angle_delta": 61.03332363077914,
+      "outer_angle": 235.75150513174754,
+      "inner_angle": 174.7181815009684,
+      "outer_triangles": 3114,
+      "inner_triangles": 1662
+    },
+    {
+      "quarter": 4,
+      "pair": 24,
+      "files": [
+        "quarter_04/24_1.stl",
+        "quarter_04/24_2.stl"
+      ],
+      "angle_delta": 90.73924342975141,
+      "outer_angle": 359.2607565702486,
+      "inner_angle": 90.0,
+      "outer_triangles": 3380,
+      "inner_triangles": 1532
+    }
+  ]
+}
